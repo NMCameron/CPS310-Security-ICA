@@ -1,0 +1,16 @@
+[
+  {
+    "name": "John",
+    "email": "john@yahoo.com",
+    "event": "Career Fair",
+    "seats": 1,
+    "check_in_code": "1234"
+  },
+  {
+    "name": "John",
+    "email": "john@yahoo.com",
+    "event": "Career Fair",
+    "seats": 1,
+    "check_in_code": "123w"
+  }
+]
